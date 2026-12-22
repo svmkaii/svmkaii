@@ -11,3 +11,4 @@ Je développe des applications pour le commerce, la création et les usages du q
 | [Atlas Storage](https://github.com/svmkaii/atlas-storage) | Explorateur de stockage Windows. Il indexe les volumes, repère les doublons et permet de comparer des relevés d’occupation. |
 | [SomniBand 10 v0.7](https://github.com/svmkaii/somniband10) | Prototype iPhone qui observe les états de sommeil d’un bracelet Xiaomi et permet d’expérimenter des rappels par vibration. |
 | [Générateur de documents](https://github.com/svmkaii/documents-generator) | Application web qui transforme une demande ou un texte importé en document modifiable et exportable. |
+| **DocuGogo** | Plateforme de gestion documentaire pour les entreprises. Les équipes créent des documents à partir de modèles, les envoient pour signature à distance et les classent dans des dossiers. |
